@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20240513/MODEL/" expressionLanguage="https://www.omg.org/spec/DMN/20240513/FEEL/" namespace="https://kie.org/dmn/_E0C78352-2805-4115-9AEF-FD11F6A4D437" id="_015BBCA9-2C60-415A-90AF-9978DB35FE95" name="DMN_D96E36F1-112E-470B-8101-2CD216D3C480" xmlns:dmndi="https://www.omg.org/spec/DMN/20230324/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:di="http://www.omg.org/spec/DMN/20180521/DI/" xmlns:kie="https://kie.org/dmn/extensions/1.0">
+  <businessKnowledgeModel name="New BKM" id="_BE184083-7EBA-48A9-9765-D1525E46AA08">
+    <variable name="New BKM" id="_86FF0447-5D0F-4263-A239-B99430379B2A" />
+  </businessKnowledgeModel>
+  <inputData name="New Input Data" id="_ED003B2E-9FBB-472B-B14D-194849672546">
+    <variable name="New Input Data" id="_66EA2FCB-7BA0-4894-8E41-40360D2D41FE" />
+  </inputData>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram id="_F686D983-5C91-41E8-89B4-F9722968B038" name="Default DRD" useAlternativeInputDataShape="false">
+      <di:extension>
+        <kie:ComponentsWidthsExtension>
+          <kie:ComponentWidths />
+        </kie:ComponentsWidthsExtension>
+      </di:extension>
+      <dmndi:DMNShape id="_536C8CB1-40BE-4799-92AD-ED431400C72D" dmnElementRef="_ED003B2E-9FBB-472B-B14D-194849672546" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="200" y="40" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_24E8C08C-1036-429D-8C74-08B898BCA2FE" dmnElementRef="_BE184083-7EBA-48A9-9765-D1525E46AA08" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="220" y="240" width="360" height="180" />
+      </dmndi:DMNShape>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>
